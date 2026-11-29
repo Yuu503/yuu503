@@ -16,11 +16,13 @@ I share technical notes, development guidelines, and Ateliers project knowledge 
 
 Technical Skills:
 
-* Programming Languages: C# (.NET Core, ASP.NET, WPF, Blazor, MAUI)
-* Databases: SQL Server, Oracle, MySQL, PostgreSQL, MongoDB
-* Cloud: Prefer Azure but have experience with both Azure and AWS
-* AI Technologies: Recently exploring OpenAI's GPT, DALL-E, and GitHub Copilot
-* Development Practices: Domain-Driven Design (DDD), Test-Driven Development (TDD), CI/CD, Agile, MVC, MVVM
+- Programming Languages: C# (.NET, .NET Core, ASP.NET, Win UI 3, WPF, Blazor, MAUI)
+- Databases: SQL Server, Oracle, MySQL, PostgreSQL, SQLite, MongoDB
+- Cloud: Azure, AWS
+- AI Technologies: OpenAI GPT (Codex), Claude (Claude Code), GitHub Copilot, and local LLMs
+  - AI Orchestration, AI Skills
+  - Microsoft Agent Framework
+- Development Practices: Domain-Driven Design (DDD), Test-Driven Development (TDD), CI/CD, Agile, MVC, MVVM
 
 ---
 
@@ -48,14 +50,8 @@ Creating with deep thought about what technology should be.
 This is how it must be.
 
 ---
-
-- 🔧 i like to factory games:
-  - ⭐Factorio, Substructure, The Riftbreaker
-  - Satisfactory, Desynced
-  - Shapez, Modulus
-
----
-
+🔧 i like to factory games:
+Factorio, Satisfactory
 <!--
 **yuu-git/yuu-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
