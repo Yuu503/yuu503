@@ -1,68 +1,100 @@
-# Profiles
+# Profile
 
 Yuu Konno  
 Systems Engineer | Japan
 
-Hello, I'm Yuu. Born in 1984, I work as a systems engineer in Japan. My primary tools are C# and .NET, and I enjoy applying them across different projects. I also like exploring new technologies, with recent interests in AI and cloud technologies. Outside of work, my hobbies include cooking and building PCs.
+**For a Better Future.**
+
+Hello, I'm Yuu. Born in 1984, I work as a systems engineer in Japan.
+
+My primary technologies are C# and .NET. My work and interests extend beyond software development to software architecture, engineering management, development processes, and operational automation.
+
+I enjoy exploring better ways of doing things, putting ideas into practice, and learning from the results.
 
 ---
 
-Most of my software development and open-source activity takes place through [Ateliers-Dev](https://github.com/Ateliers-Dev).
+## Websites & Projects
 
-My technical portfolio: [ateliers.dev](https://ateliers.dev/)  
-I share technical notes, development guidelines, and Ateliers project knowledge there.
+### Atelier Yuu
+
+[https://atelier-yuu.dev/](https://atelier-yuu.dev/)
+
+My personal portfolio, where I share my professional background, philosophy, methodologies, research, and ongoing activities.
+
+I hope it provides opportunities for collaboration, technical discussions, and mutual growth.
+
+### Ateliers
+
+[https://ateliers.dev/](https://ateliers.dev/)  
+GitHub: [Ateliers-Dev](https://github.com/Ateliers-Dev)
+
+Most of my software product development and open-source project activities take place through Ateliers-Dev.
+
+The website provides information about software projects, development guidelines, technical policies, and project knowledge.
 
 ---
 
-Technical Skills:
+## Technical Background
 
-- Programming Languages: C# (.NET, .NET Core, ASP.NET, Win UI 3, WPF, Blazor, MAUI)
-- Databases: SQL Server, Oracle, MySQL, PostgreSQL, SQLite, MongoDB
-- Cloud: Azure, AWS
-- AI Technologies: OpenAI GPT (Codex), Claude (Claude Code), GitHub Copilot, and local LLMs
-  - AI Orchestration, AI Skills
+- **Programming Languages:** C#, C++, C, VB, VBA, SQL, COBOL
+- **Platforms:** .NET, .NET Framework, Windows, Linux
+- **Application Development:** ASP.NET, Blazor, .NET MAUI, WinUI 3, WPF, Windows Forms
+- **Databases:** SQL Server, Oracle, MySQL, PostgreSQL, SQLite, MongoDB
+- **Cloud:** Azure, AWS
+- **Architecture & Design:** Domain-Driven Design (DDD), MVC, MVVM
+- **Development Practices:** Test-Driven Development (TDD), Agile, CI/CD
+- **Development & Operations:** Git, GitHub, GitLab, GitHub Actions, PowerShell
+- **AI Technologies:**
+  - OpenAI Codex, Claude Code, GitHub Copilot, and local LLMs
+  - AI Agents, AI Orchestration, and AI Skills
+  - Model Context Protocol (MCP)
   - Microsoft Agent Framework
-- Development Practices: Domain-Driven Design (DDD), Test-Driven Development (TDD), CI/CD, Agile, MVC, MVVM
+
+These include technologies I have worked with in the past, as well as areas I am currently exploring.
+
+For a more detailed technical and professional background, please visit [my personal portfolio](https://atelier-yuu.dev/).
 
 ---
 
-- 🔭 I’m currently working on: Improving workplace software design.
-- 🌱 I’m currently learning: C#, GitHub Actions, CI/CD Practices.
-- 👯 I’m looking to collaborate on: OSS Development.
-- 📫 How to reach me: Mail => [yuu.developer@gmail.com](mailto:yuu.developer@gmail.com)
-- 📫 How to reach me: X (Twitter) => [yuu_developer](https://twitter.com/yuu_developer)
+## Current Interests
+
+- AI Agents & Orchestration
+- Harness Engineering
+- Software Development & Operational Automation
+- Local LLMs
+- Engineering Management
+- Knowledge Management & Continuous Improvement
+
+## Collaboration & Contact
+
+- 👯 Interested in OSS development, technical collaboration, and research.
+- 💬 Open to exchanging ideas, technical discussions, and learning from different perspectives.
+- 📫 Email: [yuu.developer@gmail.com](mailto:yuu.developer@gmail.com)
+- 📫 X (Twitter): [@yuu_developer](https://twitter.com/yuu_developer)
 
 ---
+
+## Philosophy
 
 What it means to create—
 
-To make something convenient.  
-To make it accessible to anyone.  
-To make it simple. 
+To make things more convenient.  
+To make them accessible to everyone.  
+To keep them simple.
 
-To be there... always thinking of someone's safety.  
-To deliver security that reaches the heart... to be of use.
+To consider the safety of those who use them.  
+To provide peace of mind through technology.
 
-Even if they never realize how it works...  
-Creating with this in mind.  
-Creating with deep thought about what technology should be.
+Even when people never notice how it works,  
+to create with these principles in mind,  
+and to keep thinking about what technology should be.
 
-This is how it must be.
+**Always looking for better ways to do things and putting them into practice.**
 
 ---
-🔧 i like to factory games:
-Factorio, Satisfactory
-<!--
-**yuu-git/yuu-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Beyond Technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🍳 Cooking
+- 🖥️ Building PCs
+- 🔧 Factory and automation games: Factorio, Satisfactory
