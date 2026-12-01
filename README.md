@@ -78,18 +78,18 @@ For a more detailed technical and professional background, please visit [my pers
 
 What it means to create—
 
-To make things more convenient.  
-To make them accessible to everyone.  
-To keep them simple.
+To make something convenient.  
+To make it accessible to anyone.  
+To make it simple. 
 
-To consider the safety of those who use them.  
-To provide peace of mind through technology.
+To be there... always thinking of someone's safety.  
+To deliver security that reaches the heart... to be of use.
 
-Even when people never notice how it works,  
-to create with these principles in mind,  
-and to keep thinking about what technology should be.
+Even if they never realize how it works...  
+Creating with this in mind.  
+Creating with deep thought about what technology should be.
 
-**Always looking for better ways to do things and putting them into practice.**
+This is how it must be.
 
 ---
 
